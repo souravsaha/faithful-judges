@@ -1,0 +1,1 @@
+     ISA1500 4948300  242657732 2008-10-03T02:54:16Z  SmackBot 433328    Computer storage devices      The iSA1500 is a  1U  iSCSI  storage array manufactured by   Adaptec . The storage  virtualization software was provided by UK firm    Elipsan  .   It received the award for 'Best Storage Networking Hardware Product' at the  2005 Techworld Network Awards.      

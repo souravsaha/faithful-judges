@@ -1,0 +1,1 @@
+  Reentrant mutex 1580016  243069213 2008-10-05T00:33:25Z  Chanakal 6291052    Concurrency control     A reentrant mutex is a  mutual exclusion mechanism.  In a reentrant mutex, the same thread can acquire the lock multiple times. However, the lock must be released the same number of times or else other threads will be unable to acquire the lock.  

@@ -1,0 +1,1 @@
+     W32/Bolgimo.worm (computer worm) 1642267  42287114 2006-03-05T03:22:42Z  Liface 185795    Exploit-based worms     W32/Bolgimo.worm is a Win32  computer worm,a self-replicating  computer program similar to a  computer virus, which attempts to repair  unpatched  Windows computers on a network.     
