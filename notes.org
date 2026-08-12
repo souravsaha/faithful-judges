@@ -91,7 +91,9 @@ How do deep networks learn features from data?
 
 
 
+*** Other related stuffs:
 
+if time permits.. https://judge2026.github.io/#deliverable
 
 
 
