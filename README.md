@@ -6,6 +6,15 @@ This repository contains a pipeline for generating LLM-based sentence/document r
 
 > The example commands below use the INEX 2009 files (`inex-09`). To run on INEX 2010, point the dataset, topics, qrels, and document arguments to the corresponding 2010 files.
 
+## Prompts
+
+- **Prompt used in Section 3.1 (Rationale extraction):**
+  [`prompts/segment_level_prompt.pdf`](prompts/segment_level_prompt.pdf)
+- **Prompt used in Section 3.3 (Relevance prediction):**
+  [`prompts/relevance_prediction_prompt.pdf`](prompts/relevance_prediction_prompt.pdf)
+
+## Pipeline Overview
+
 ```
 Step 1: new_prompt_builder_combined.py       -> build prompts / Gemini batch requests
    |
@@ -15,6 +24,24 @@ Step 3: doc_level_predict_all_async.py       -> document-level prediction (async
    |
 Step 4: analyze_yes_no.py                    -> analyze judge logits (yes/no)
 ```
+
+---
+
+## Supported Models
+
+**Open-weight models**
+
+- Llama-3.1-8B-Instruct
+- Qwen-3-8B
+- Mistral-7B-Instruct-v0.3
+- Qwen-2.5-72B-Instruct
+- Llama-3.3-70B-Instruct
+- GPT-OSS-20B
+
+**API-based models**
+
+- gemini-3.1-flash-lite (supports batch mode, see Steps 1 and 2)
+- deepseek-v4.1-flash
 
 ---
 
