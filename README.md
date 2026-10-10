@@ -15,7 +15,7 @@ This repository contains a pipeline for generating LLM-based sentence/document r
 
 ## Token usage 
 
-On average, our rationale extraction prompts reduce the number of LLM-generated tokens by 6-7x compared to prior work. The exact numbers for different LLMs are shown below.
+On average, our rationale extraction prompts reduce the number of LLM-generated tokens by 6-7x compared to prior work. For example, the exact numbers for four different LLM families are shown below.
 
 ### INEX 2009
 
