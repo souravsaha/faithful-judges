@@ -16,13 +16,13 @@ This repository contains a pipeline for generating LLM-based sentence/document r
 ## Pipeline Overview
 
 ```
-Step 1: new_prompt_builder_combined.py       -> build prompts / Gemini batch requests
+Step 1: new_prompt_builder_combined.py       -> build prompt and produce LLM-generated ratinales
    |
 Step 2: parse-results-for-inex.py            -> parse Gemini batch output (optional)
    |
-Step 3: doc_level_predict_all_async.py       -> document-level prediction (async)
+Step 3: doc_level_predict_all_async.py       -> produce judgement for D, D-E_{L}, and D-E_{H}
    |
-Step 4: analyze_yes_no.py                    -> analyze judge logits (yes/no)
+Step 4: analyze_yes_no.py                    -> analyze judge logits or yes/ no.
 ```
 
 ---
@@ -60,7 +60,7 @@ Step 4: analyze_yes_no.py                    -> analyze judge logits (yes/no)
 
 ## Step 1 — Build Prompts / Batch Requests
 
-Generates the prompts for each query–document pair and writes them in a format ready for submission to the LLM.
+Generates and produce LLM-generated ratinales for each query–document pair and writes them in a format ready for submission to the LLM.
 
 For Gemini, requests are prepared for **batch mode**, which is submitted in bulk to reduce LLM usage cost.
 
