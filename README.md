@@ -13,6 +13,29 @@ This repository contains a pipeline for generating LLM-based sentence/document r
 - **Prompt used in Section 3.3 (Relevance prediction):**
   [`prompts/relevance_prediction_prompt.pdf`](prompts/relevance_prediction_prompt.pdf)
 
+## Token usage 
+
+On average, our rationale extraction prompts reduce the number of LLM-generated tokens by 6-7x compared to prior work. The exact numbers for different LLMs are shown below.
+
+### INEX 2009
+
+| Model | Tokens | Ratio (8192 / Tokens) |
+| :--- | :---: | :---: |
+| Llama-8b | 1,130.92 | 7.24 |
+| qwen-7B | 1,245.18 | 6.58 |
+| mistral-7B | 1,333.01 | 6.15 |
+| gpt-oss-20B | 1,130.92 | 7.24 |
+
+### INEX 2010
+
+| Model | Tokens | Ratio (8192 / Tokens) |
+| :--- | :---: | :---: |
+| Llama-8b | 1,152.49 | 7.11 |
+| qwen-7B | 1,272.18 | 6.44 |
+| mistral-7B | 1,361.60 | 6.02 |
+| gpt-oss-20B | 1,152.49 | 7.11 |
+
+
 ## Pipeline Overview
 
 ```
