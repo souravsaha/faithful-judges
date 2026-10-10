@@ -21,18 +21,18 @@ On average, our rationale extraction prompts reduce the number of LLM-generated 
 
 | Model | Tokens | Ratio (8192 / Tokens) |
 | :--- | :---: | :---: |
-| Llama-8b | 1,130.92 | 7.24 |
-| qwen-7B | 1,245.18 | 6.58 |
-| mistral-7B | 1,333.01 | 6.15 |
+| Mistral-7B | 1,333.01 | 6.15 |
+| Llama | 1,130.92 | 7.24 |
+| Qwen | 1,245.18 | 6.58 |
 | gpt-oss-20B | 1,130.92 | 7.24 |
 
 ### INEX 2010
 
 | Model | Tokens | Ratio (8192 / Tokens) |
 | :--- | :---: | :---: |
-| Llama-8b | 1,152.49 | 7.11 |
-| qwen-7B | 1,272.18 | 6.44 |
-| mistral-7B | 1,361.60 | 6.02 |
+| Mistral-7B | 1,361.60 | 6.02 |
+| Llama | 1,152.49 | 7.11 |
+| Qwen  | 1,272.18 | 6.44 |
 | gpt-oss-20B | 1,152.49 | 7.11 |
 
 
