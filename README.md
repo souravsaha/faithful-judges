@@ -226,7 +226,7 @@ Below Tables report the exact numbers for four open-weight model families. A sim
 
 ### INEX 2009
 
-| Model | Tokens | Ratio (8192 / Tokens) |
+| Model | Est. Output Tokens | Ratio (8192 / Tokens) |
 | :--- | :---: | :---: |
 | Mistral-7B | 1,333.01 | 6.15 |
 | Llama | 1,130.92 | 7.24 |
@@ -235,7 +235,7 @@ Below Tables report the exact numbers for four open-weight model families. A sim
 
 ### INEX 2010
 
-| Model | Tokens | Ratio (8192 / Tokens) |
+| Model | Est. Output Tokens | Ratio (8192 / Tokens) |
 | :--- | :---: | :---: |
 | Mistral-7B | 1,361.60 | 6.02 |
 | Llama | 1,152.49 | 7.11 |
