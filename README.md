@@ -1,6 +1,6 @@
 # INEX 2009/2010: Faithfulness of LLMs-as-a-Judge
 
-> **Note:** This paper is under review at ECIR 2027. Please do not share the code.
+This paper has been accepted to ECIR 2027 in the full papers track for presentation. More details about the paper is coming soon.  
 
 This repository contains a pipeline for generating LLM-based rationales (segment- or sentence-level relevance labels) and using them for document-level relevance prediction and faithfulness analysis. It works on the **INEX 2009 and INEX 2010 collections**.
 
